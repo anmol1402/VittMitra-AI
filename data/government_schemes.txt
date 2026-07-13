@@ -1,0 +1,89 @@
+Government Financial Schemes and Digital Banking in India
+
+1. JAN DHAN YOJANA (PMJDY)
+The Pradhan Mantri Jan Dhan Yojana is a national mission to ensure financial inclusion across India.
+Key features:
+- Zero minimum balance savings account at any nationalized bank or post office.
+- Free RuPay debit card with built-in Rs. 2 lakh accident insurance cover.
+- Overdraft facility of up to Rs. 10,000 after 6 months of satisfactory account operation.
+- Access to pension, insurance, and DBT (Direct Benefit Transfer) schemes.
+- Eligible for: Any Indian citizen without a bank account.
+How to open: Visit nearest nationalized bank or post office with Aadhaar card and passport-size photo.
+
+2. DIRECT BENEFIT TRANSFER (DBT)
+DBT is the government mechanism for transferring subsidies and scheme benefits directly to beneficiaries' bank accounts using Aadhaar linking.
+- Eliminates middlemen and ensures money reaches the intended beneficiary.
+- Examples: LPG subsidy, MGNREGA wages, PM Kisan, scholarships.
+- To receive DBT: Link your Aadhaar to your bank account (at the bank branch or via net banking).
+
+3. AADHAAR-ENABLED PAYMENT SYSTEM (AEPS)
+AEPS allows you to do banking transactions using only your Aadhaar number and fingerprint.
+- No debit card, no mobile phone required.
+- Available at Banking Correspondents (BC agents) in villages.
+- Transactions: Cash withdrawal, balance inquiry, mini statement, fund transfer.
+- Daily limit: Rs. 10,000 per day.
+Safety alert: Never give your Aadhaar to anyone claiming to withdraw money on your behalf using AEPS without your presence. Always ensure the fingerprint device is used by YOU.
+
+4. BHIM APP
+BHIM (Bharat Interface for Money) is the official UPI app developed by NPCI.
+- Free to download on Android and iOS.
+- Works with any bank account on the UPI network.
+- No need for internet banking registration.
+- Features: Send/receive money, check balance, scan QR code, pay bills.
+- Safety: Never download a fake "BHIM" app. Only download from official app stores.
+
+5. NATIONAL PENSION SYSTEM (NPS)
+NPS is a voluntary long-term retirement savings scheme regulated by PFRDA.
+- Minimum contribution: Rs. 1,000/year.
+- Two accounts: Tier-1 (locked till age 60, tax benefits) and Tier-2 (flexible withdrawal, no tax benefit).
+- Returns: Market-linked, historically 8%–12% p.a. depending on fund choice.
+- Tax benefit: Investment up to Rs. 1.5 lakh under Sec 80C + additional Rs. 50,000 under Sec 80CCD(1B).
+- At retirement: 60% of corpus can be withdrawn tax-free; 40% must be used to buy an annuity.
+
+6. ATAL PENSION YOJANA (APY)
+APY is targeted at workers in the unorganized sector.
+- Guaranteed monthly pension of Rs. 1,000, 2,000, 3,000, 4,000, or 5,000 at age 60.
+- Contribution amount varies by age of joining and pension chosen (lower contribution if joined at younger age).
+- Government co-contribution: 50% of subscriber's contribution or Rs. 1,000/year (whichever is lower) for 5 years for subscribers who are not taxpayers.
+- Eligible: Indians aged 18–40 years with a bank account and mobile number.
+
+7. PM JEEVAN JYOTI BIMA YOJANA (PMJJBY)
+- Life insurance coverage of Rs. 2 lakh in case of death.
+- Annual premium: Rs. 436/year (auto-debited from bank account).
+- Eligible: Bank account holders aged 18–50 years.
+- Enroll through your bank branch or mobile banking app.
+
+8. PM SURAKSHA BIMA YOJANA (PMSBY)
+- Accidental death and disability insurance of Rs. 2 lakh.
+- Annual premium: Only Rs. 20/year.
+- Eligible: Bank account holders aged 18–70 years.
+- Enroll through your bank or through BHIM/UPI app.
+
+9. MUDRA LOAN (PMMY)
+Pradhan Mantri Mudra Yojana provides loans to small and micro enterprises.
+- Shishu: Up to Rs. 50,000 (starting businesses)
+- Kishor: Rs. 50,001 to Rs. 5 lakh (established businesses needing growth)
+- Tarun: Rs. 5 lakh to Rs. 10 lakh (well-established businesses)
+- No collateral required for Shishu and Kishor loans.
+- Apply at any bank, NBFC, or MFI.
+
+10. STAND-UP INDIA
+Loans between Rs. 10 lakh and Rs. 1 crore for:
+- At least one SC/ST borrower per bank branch.
+- At least one woman borrower per bank branch.
+- For setting up greenfield (new) enterprises in manufacturing, services, or trading.
+
+11. DIGITAL PAYMENTS ECOSYSTEM IN INDIA
+- UPI: Unified Payments Interface (real-time bank transfers)
+- IMPS: Immediate Payment Service (24x7 bank-to-bank, for net banking)
+- NEFT: National Electronic Funds Transfer (batch, same-day settlement)
+- RTGS: Real-Time Gross Settlement (minimum Rs. 2 lakh, instant, for large transfers)
+- Debit Card: Used at ATMs and point-of-sale terminals
+- Mobile Wallets: Paytm, PhonePe wallet, Amazon Pay (limited to wallet balance)
+
+12. RBI GUIDELINES FOR DIGITAL BANKING SAFETY
+- Banks will NEVER ask for your OTP, PIN, or password via phone, email, or SMS.
+- Lock your account immediately if you suspect fraud: Call your bank's 24x7 helpline.
+- Report unauthorized transactions within 3 working days for zero liability.
+- Register for SMS alerts for all transactions above Rs. 1.
+- Use the RBI's Banking Ombudsman for unresolved complaints: https://www.rbi.org.in

@@ -1,0 +1,93 @@
+Interest Rates, Loans, and Savings – Financial Literacy Guide
+
+1. WHAT IS AN INTEREST RATE?
+An interest rate is the cost of borrowing money or the reward for saving money, expressed as a percentage of the principal amount per year (per annum or p.a.).
+- For borrowers: Interest is what you pay extra on top of the amount you borrowed.
+- For savers: Interest is what you earn on top of the money you deposited.
+
+2. SIMPLE INTEREST (SI)
+Formula: SI = (Principal × Rate × Time) / 100
+Where:
+  - Principal (P) = The original amount of money
+  - Rate (R) = Annual interest rate in percentage
+  - Time (T) = Duration in years
+
+Example: You invest Rs. 10,000 at 8% per year for 3 years.
+SI = (10,000 × 8 × 3) / 100 = Rs. 2,400
+Total amount received = Rs. 10,000 + Rs. 2,400 = Rs. 12,400
+
+3. COMPOUND INTEREST (CI)
+In compound interest, you earn interest on your previously earned interest as well. This is the power of compounding.
+Formula: A = P × (1 + R/n)^(n×T)
+Where:
+  - A = Final amount
+  - P = Principal
+  - R = Annual interest rate (as a decimal, so 8% = 0.08)
+  - n = Number of times interest is compounded per year (monthly = 12, quarterly = 4, yearly = 1)
+  - T = Time in years
+
+Example: Rs. 10,000 at 8% compounded quarterly for 3 years.
+A = 10,000 × (1 + 0.08/4)^(4×3) = 10,000 × (1.02)^12 ≈ Rs. 12,682
+CI = Rs. 12,682 - Rs. 10,000 = Rs. 2,682
+
+4. EMI (EQUATED MONTHLY INSTALMENT)
+When you take a loan (home, car, personal), you repay it in fixed monthly instalments called EMIs.
+Formula: EMI = [P × R × (1+R)^N] / [(1+R)^N - 1]
+Where:
+  - P = Loan principal amount
+  - R = Monthly interest rate = Annual rate / 12 / 100
+  - N = Loan tenure in months
+
+Example: Home loan of Rs. 20,00,000 at 9% p.a. for 20 years (240 months).
+R = 9/12/100 = 0.0075
+EMI = [2000000 × 0.0075 × (1.0075)^240] / [(1.0075)^240 - 1]
+EMI ≈ Rs. 17,995 per month
+Total amount paid = 17,995 × 240 = Rs. 43,18,800
+Interest paid = Rs. 43,18,800 - Rs. 20,00,000 = Rs. 23,18,800
+
+5. TYPES OF BANK ACCOUNTS AND THEIR INTEREST RATES IN INDIA (APPROXIMATE)
+- Savings Account: 2.5% – 7% p.a. (varies by bank; Small Finance Banks offer more)
+- Fixed Deposit (FD): 6% – 8.5% p.a. (higher for senior citizens, typically +0.5%)
+- Recurring Deposit (RD): Similar to FD rates, on monthly contributions
+- Post Office Savings: 4% p.a. (government-backed, safe)
+- Public Provident Fund (PPF): Currently ~7.1% p.a. (tax-free, 15-year lock-in)
+- National Savings Certificate (NSC): ~7.7% p.a. (5-year lock-in, tax benefit)
+
+6. LOAN INTEREST RATES IN INDIA (APPROXIMATE)
+- Home Loan: 8.5% – 10% p.a.
+- Personal Loan: 10% – 24% p.a. (unsecured, higher risk for bank)
+- Car Loan: 8.5% – 12% p.a.
+- Education Loan: 8% – 14% p.a.
+- Credit Card Outstanding: 24% – 48% p.a. (extremely high — always pay in full)
+- Microfinance Loans: Up to 26% p.a. (regulated by RBI)
+
+7. CREDIT SCORE (CIBIL SCORE)
+A credit score is a number between 300 and 900 that represents your creditworthiness.
+- 750-900: Excellent — best loan interest rates offered
+- 650-749: Good — loan approval likely at moderate rates
+- 550-649: Fair — loan possible but at higher rates
+- 300-549: Poor — loan applications likely rejected
+
+How to improve your credit score:
+- Pay all EMIs and credit card bills on time.
+- Keep your credit card utilization below 30% of the limit.
+- Avoid applying for too many loans at the same time.
+- Check your CIBIL report annually for free at cibil.com.
+
+8. FIXED DEPOSIT (FD) – HOW IT WORKS
+- You deposit a lump sum for a fixed period (7 days to 10 years).
+- The bank pays a guaranteed fixed interest rate.
+- At maturity, you receive principal + interest.
+- Premature withdrawal is allowed but may attract a penalty of 0.5% – 1%.
+- FDs up to Rs. 5 lakh per depositor per bank are insured by DICGC (government guarantee).
+
+9. RECURRING DEPOSIT (RD) – HOW IT WORKS
+- You deposit a fixed amount every month for a chosen tenure.
+- Ideal for salaried individuals to build savings discipline.
+- Earns interest similar to FD.
+- Example: Investing Rs. 2,000/month for 2 years at 7% p.a. yields approximately Rs. 51,600 at maturity.
+
+10. POWER OF COMPOUNDING – START EARLY
+Investing Rs. 1,000/month from age 25 at 12% annual return gives approximately Rs. 1.18 crore by age 65.
+Investing Rs. 1,000/month from age 35 at 12% annual return gives approximately Rs. 35 lakh by age 65.
+Starting 10 years earlier can result in 3x more wealth due to compounding.

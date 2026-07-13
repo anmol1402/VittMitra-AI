@@ -1,0 +1,60 @@
+Online Financial Scams – Awareness and Prevention Guide
+
+1. WHY DIGITAL FINANCIAL FRAUD IS RISING
+The rapid adoption of digital payments in India has been accompanied by a rise in online financial fraud. Cybercriminals exploit new users' lack of awareness to steal money. Understanding how these scams work is the best defence.
+
+2. THE GOLDEN RULE OF DIGITAL SAFETY
+You will NEVER be asked for your OTP, UPI PIN, ATM PIN, CVV, or full bank account number by a legitimate bank, payment app, or government body. Anyone asking for these over a call, SMS, or message is a fraudster. Hang up immediately.
+
+3. COMMON TYPES OF ONLINE SCAMS
+
+A. UPI MONEY REQUEST SCAM
+How it works: Fraudster sends a "Collect Request" (a payment request) in UPI apps. They claim you will receive money (lottery, refund, government aid) and ask you to "approve" it. In reality, approving the request DEDUCTS money from your account.
+Prevention: Approving a UPI collect request means PAYING money. If you did not initiate a purchase, never approve a collect request.
+
+B. OTP FRAUD (One-Time Password Theft)
+How it works: Caller pretends to be a bank executive or telecom employee. They say your KYC is incomplete or account will be blocked. They ask you to share the OTP received on your phone to "verify" you.
+Prevention: OTP is a one-time password that is only for YOUR use on an official website or app. Never share it with anyone. The bank already knows who you are.
+
+C. SCREEN SHARING / REMOTE ACCESS SCAM
+How it works: Fraudster asks you to download remote-access apps like AnyDesk or TeamViewer, claiming they are from technical support. Once access is granted, they can see your banking apps and transfer money.
+Prevention: Never download a screen-sharing app at the request of someone who called you. Legitimate banks never ask for remote access.
+
+D. FAKE CUSTOMER CARE SCAM
+How it works: Fraudsters create fake customer care numbers for popular banks and apps on Google. Searching "XYZ Bank customer care number" may return a fake number. Calling it leads to impersonation and fraud.
+Prevention: Always get customer care numbers from your bank's official website or the back of your debit card. Save it in your contacts.
+
+E. KYC UPDATE FRAUD
+How it works: SMS or WhatsApp message claims your mobile wallet or bank KYC is expired. It directs you to a fake website or asks for personal details over the phone.
+Prevention: Banks update KYC only through their official app or by visiting a branch. Never click links in SMS messages claiming your KYC is expired.
+
+F. LOTTERY / JOB / PRIZE SCAM
+How it works: You receive a message saying you have won a prize, a lottery, or a high-paying job. To claim, you are asked to pay a "processing fee" or share your bank details.
+Prevention: Legitimate lotteries and prizes do not ask you to pay to claim winnings. It is always a scam.
+
+G. FAKE QR CODE SCAM
+How it works: A buyer online (OLX, social media) sends a QR code and says "scan this to receive payment for the item you are selling." Scanning the QR and entering your PIN actually sends money to the fraudster.
+Prevention: Scanning a QR code is for PAYING, not receiving. Never enter your UPI PIN to receive money.
+
+H. LOAN APP FRAUD
+How it works: Fraudulent loan apps on the internet (not on official app stores) offer instant loans with no verification. They harvest your contacts and photos and use them to harass and blackmail you.
+Prevention: Only use loan products from RBI-registered NBFCs and banks. Check the RBI website for a list of registered entities.
+
+4. WHAT TO DO IF YOU ARE SCAMMED
+Step 1: Immediately call your bank's 24x7 helpline and freeze your account or card.
+Step 2: File a complaint on the National Cybercrime Reporting Portal: https://cybercrime.gov.in (Helpline: 1930).
+Step 3: Contact your UPI app's in-app support to report the fraudulent transaction.
+Step 4: File a police report at your nearest cyber crime police station.
+Step 5: Keep all evidence: screenshots, messages, transaction IDs, and call recordings.
+
+5. HOW TO VERIFY A SAFE WEBSITE
+- Look for "https://" and a padlock icon in the browser address bar.
+- Check the exact domain name carefully — fraudsters use domains like "sbi-bank-india.com" instead of "sbi.co.in".
+- Never make payments on a site you reached via a link in an SMS or email.
+
+6. PROTECTING YOUR DEVICES
+- Keep your phone software and banking apps updated.
+- Use a strong screen lock (PIN, fingerprint, or face lock).
+- Do not use public Wi-Fi for banking transactions.
+- Enable two-factor authentication on all financial apps.
+- Regularly check your bank statement for unauthorized transactions.

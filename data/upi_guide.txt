@@ -1,0 +1,58 @@
+UPI (Unified Payments Interface) – Complete Guide for Digital Financial Literacy
+
+1. WHAT IS UPI?
+UPI stands for Unified Payments Interface. It is a real-time payment system developed by the National Payments Corporation of India (NPCI). UPI allows users to transfer money instantly between bank accounts using a smartphone app, any time of the day, including weekends and public holidays.
+
+2. HOW TO SET UP UPI
+Step 1: Download a UPI-enabled app such as BHIM, PhonePe, Google Pay, Paytm, or your bank's official app.
+Step 2: Register using your mobile number that is linked to your bank account.
+Step 3: Add your bank account by selecting your bank from the list.
+Step 4: Set a UPI PIN using the last 6 digits of your debit card and its expiry date.
+Step 5: Your UPI ID (also called Virtual Payment Address or VPA) is created automatically, e.g., yourname@bankname.
+
+3. HOW TO SEND MONEY USING UPI
+- Open your UPI app.
+- Tap "Send Money" or "Pay".
+- Enter the recipient's UPI ID, phone number, or scan their QR code.
+- Enter the amount and a note (optional).
+- Confirm the transaction with your 4 or 6-digit UPI PIN.
+- You will receive a confirmation message for the transaction.
+
+4. HOW TO RECEIVE MONEY USING UPI
+- Share your UPI ID or QR code with the sender.
+- The money arrives directly in your linked bank account within seconds.
+- You do NOT need to share your bank account number, IFSC code, or any other sensitive detail.
+
+5. UPI TRANSACTION LIMITS
+- Maximum transaction limit: Rs. 1 lakh per transaction (Rs. 2 lakh for specific cases like medical emergencies).
+- Daily transaction limit: Up to Rs. 1 lakh per day per UPI account (varies by bank).
+- There is no minimum transaction limit.
+
+6. UPI CHARGES
+- UPI transactions are free for person-to-person (P2P) payments.
+- Some merchant payments (P2M) above certain limits may attract a small charge from banks.
+
+7. BENEFITS OF UPI
+- Available 24x7, even on public holidays.
+- No need to carry cash.
+- Instant transfers to any bank in India.
+- Secure with two-factor authentication (registered mobile + UPI PIN).
+- Works even in low-internet conditions.
+
+8. IMPORTANT UPI SAFETY RULES
+- NEVER share your UPI PIN with anyone, including bank employees or customer care agents.
+- NEVER enter your PIN to RECEIVE money. Money is received without any PIN.
+- Be suspicious of any request that asks you to scan a QR code or enter a PIN to receive money. This is a scam.
+- Verify the UPI ID or mobile number before sending money.
+- Use only official bank apps or NPCI-certified apps.
+
+9. COMMON UPI ERROR CODES
+- Transaction Declined: Insufficient funds or daily limit exceeded.
+- Payment Pending: Bank server slow; check after 30 minutes before re-initiating.
+- Invalid UPI ID: Recipient ID is incorrect; verify before retrying.
+- UPI PIN Blocked: Contact your bank or reset via your debit card.
+
+10. HOW TO RAISE A UPI COMPLAINT
+- In the UPI app, go to Transaction History, select the failed transaction, and tap "Raise a Dispute" or "Report an Issue".
+- Alternatively, call NPCI helpline: 1800-120-1740 or your bank's customer care.
+- You can also file on the NPCI portal: https://www.npci.org.in

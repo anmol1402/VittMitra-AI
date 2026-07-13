@@ -1,0 +1,37 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# VittMitra AI – Requirements
+# IBM Granite · LangChain RAG · FAISS · Streamlit · Multilingual
+# ──────────────────────────────────────────────────────────────────────────────
+
+# --- Core UI Framework ---
+streamlit>=1.35.0
+
+# --- IBM watsonx / Watson Machine Learning SDK ---
+ibm-watsonx-ai>=1.1.2
+
+# --- LangChain Ecosystem ---
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-community>=0.2.0
+langchain-text-splitters>=0.2.0
+langchain-ibm>=0.1.3          # IBM Granite WatsonxLLM wrapper
+
+# --- Embedding Model (local, no GPU required) ---
+sentence-transformers>=3.0.0
+
+# --- Vector Store ---
+faiss-cpu>=1.8.0
+
+# --- Document Loaders & Text Processing ---
+pypdf>=4.2.0                   # PDF ingestion
+unstructured>=0.14.0           # Generic document parsing fallback
+
+# --- Translation (lightweight, no paid API) ---
+deep-translator>=1.11.4        # GoogleTranslator wrapper; free & offline-capable
+langdetect>=1.0.9              # Language auto-detection
+
+# --- Utilities ---
+python-dotenv>=1.0.0           # Load .env credentials safely
+pydantic>=2.7.0                # Data validation
+tiktoken>=0.7.0                # Token counting for chunk sizing
+numpy>=1.26.0

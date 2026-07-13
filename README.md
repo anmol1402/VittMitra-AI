@@ -1,6 +1,6 @@
 # VittMitra AI 💰
 ### AI Agent for Digital Financial Literacy
-**Problem Statement No. 7 — IBM watsonx.ai Hackathon**
+**Problem Statement No. 7 — IBM watsonx.ai**
 
 ---
 
